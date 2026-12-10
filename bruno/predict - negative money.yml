@@ -1,0 +1,37 @@
+info:
+  name: predict - negative money
+  type: http
+  seq: 8
+
+http:
+  method: POST
+  url: http://127.0.0.1:5000/predict
+  body:
+    type: json
+    data: |-
+      {
+        "time_left": 40,
+        "ct_score": 8,
+        "t_score": 6,
+        "map": "de_dust2",
+        "bomb_planted": false,
+        "ct_health": 300,
+        "t_health": 100,
+        "ct_armor": 300,
+        "t_armor": 100,
+        "ct_helmets": 3,
+        "t_helmets": 1,
+        "ct_money": -4000,
+        "t_money": 2000,
+        "ct_defuse_kits": 2,
+        "ct_players_alive": 3,
+        "t_players_alive": 1
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

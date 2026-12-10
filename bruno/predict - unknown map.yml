@@ -1,7 +1,7 @@
 info:
-  name: predict - missing fields
+  name: predict - unknown map
   type: http
-  seq: 2
+  seq: 6
 
 http:
   method: POST
@@ -13,7 +13,7 @@ http:
         "time_left": 40,
         "ct_score": 8,
         "t_score": 6,
-        "map": "de_dust2",
+        "map": "de_göteborg2",
         "bomb_planted": false,
         "ct_health": 300,
         "t_health": 100,
@@ -21,7 +21,7 @@ http:
         "t_armor": 100,
         "ct_helmets": 3,
         "t_helmets": 1,
-
+        "ct_money": 4000,
         "t_money": 2000,
         "ct_defuse_kits": 2,
         "ct_players_alive": 3,

@@ -1,7 +1,7 @@
 info:
   name: predict - wrong type
   type: http
-  seq: 3
+  seq: 5
 
 http:
   method: POST
@@ -21,7 +21,7 @@ http:
         "t_armor": 100,
         "ct_helmets": 3,
         "t_helmets": 1,
-        "ct_money": 4000,
+        "ct_money": "två_tusen",
         "t_money": 2000,
         "ct_defuse_kits": 2,
         "ct_players_alive": 3,
