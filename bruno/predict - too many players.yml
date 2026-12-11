@@ -25,7 +25,7 @@ http:
         "t_money": 2000,
         "ct_defuse_kits": 2,
         "ct_players_alive": 3,
-        "t_players_alive": 6
+        "t_players_alive": 6 // Max 5 spelare kan finnas
       }
   auth: inherit
 

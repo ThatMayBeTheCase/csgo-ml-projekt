@@ -21,7 +21,7 @@ http:
         "t_armor": 100,
         "ct_helmets": 3,
         "t_helmets": 1,
-        "ct_money": "två_tusen",
+        "ct_money": "två_tusen", // Fel typ
         "t_money": 2000,
         "ct_defuse_kits": 2,
         "ct_players_alive": 3,
